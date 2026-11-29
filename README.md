@@ -65,6 +65,7 @@ Maintained by [China Revealed](https://china-revealed.com/), a free English trav
 - [When to Visit China](https://china-revealed.com/articles/best-time-to-visit-china-weather-holidays-crowds/) - Weather, public holidays and crowd seasons.
 - [Itineraries](https://china-revealed.com/itineraries/) - Ready-made routes by region and trip length.
 - [Destination & Planning Guides](https://china-revealed.com/travel-guides/) - All long-form planning guides in one place.
+- [China First Day](https://chinafirstday.com/en) - Interactive first-day China arrival checklist and free English guides covering Alipay/WeChat Pay, eSIM connectivity, airport transfers, hotel check-in, 12306 trains, and Mandarin phrases.
 
 ## Visa & Entry
 
