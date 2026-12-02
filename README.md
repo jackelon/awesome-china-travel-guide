@@ -137,6 +137,8 @@ Prepare a mobile payment app and a cash backup. These guides cover foreign-card 
 
 ## Food & Dining
 
+- [Ordering Luosifen in Liuzhou](https://egourd.com/food-culture/liuzhou-luosifen-guide/) - Explains how to order a bowl, compare toppings and read local noodle-shop prices.
+
 - ⭐ [Eating in China for the First Time](https://china-revealed.com/articles/eating-in-china-first-time/) - Ordering, menus and keeping your stomach happy.
 - [Special Diets in China](https://china-revealed.com/articles/special-diets-china-vegetarian-halal-allergies/) - Vegetarian, halal and allergy cards.
 - [Chinese Food](https://china-revealed.com/food/) - Dish guide organised by category and region.
