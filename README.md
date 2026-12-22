@@ -78,6 +78,7 @@ Entry rules change. Confirm eligibility with the [National Immigration Administr
 - [China Family Visas: Q1, Q2, S1 or S2](https://china-revealed.com/articles/china-family-visas-q1-q2-s1-s2/) - Visiting or joining family in China.
 - [China Work Visa: Z Visa to Residence Permit](https://china-revealed.com/articles/china-work-visa-z-permit/) - From job offer to residence permit.
 - [China Student Visa: X1 and X2](https://china-revealed.com/articles/china-student-visa-x1-x2/) - Student visas and your first month.
+- [China Verified Visa Checker](https://chinaverified.org/tools/visa-checker/) - Free checker that shows whether a passport qualifies for 30-day visa-free entry, a mutual visa exemption or 240-hour transit, with links to official sources.
 - [National Immigration Administration](https://en.nia.gov.cn/) - Official entry policy announcements (official).
 
 ## Payment
