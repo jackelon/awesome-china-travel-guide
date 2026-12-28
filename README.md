@@ -167,6 +167,7 @@ Keep your hotel address, insurance assistance details and consular contacts avai
 ## Language & Etiquette
 
 - ⭐ [Basic Mandarin Phrases for China Travel](https://china-revealed.com/articles/basic-mandarin-phrases-china-travel/) - Phrases you will actually use.
+- [One Tone Off](https://zigrove.com/learn/one-tone-off.html) - Listen for the difference between soup and sugar, or a cup and a quilt, in Mandarin.
 - [China Etiquette Dos and Don'ts](https://china-revealed.com/articles/china-etiquette-dos-and-donts/) - Table manners, gifts and social norms.
 - [Smoking in China](https://china-revealed.com/articles/smoking-in-china-secondhand-smoke-cigarette-culture/) - Rules, etiquette and avoiding secondhand smoke.
 - [Pleco](https://www.pleco.com/) - Chinese dictionary app with camera lookup.
