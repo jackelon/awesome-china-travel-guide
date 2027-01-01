@@ -183,6 +183,8 @@ Keep your hotel address, insurance assistance details and consular contacts avai
 
 ⭐ [All destinations](https://china-revealed.com/destinations/) - Browse every province and city guide.
 
+- [Guangdong Local Travel](https://travel.guangdonglocal.com/travel-guides/) - Independent English-language Guangzhou and Guangdong guides from a local team, covering Cantonese food, wholesale markets, visa-free entry and day trips.
+
 ### Top Cities
 
 | City | Guide | City | Guide |
