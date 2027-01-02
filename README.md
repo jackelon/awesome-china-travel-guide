@@ -150,6 +150,7 @@ Check device compatibility, coverage and the current terms of your chosen provid
 - ⭐ [VPNs in China: eSIMs, Apps & Subscription Setup](https://china-revealed.com/articles/china-vpn-esim-subscription-setup/) - Staying connected to the services you use at home.
 - [How to Set Up Your Phone for China](https://china-revealed.com/articles/china-phone-setup-esim-sms/) - eSIM, bank SMS and offline backups.
 - [Does Google Work in China?](https://china-revealed.com/articles/does-google-work-in-china/) - What works, what doesn't and alternatives.
+- [eSIM for China Without ID](https://www.noidesim.com/blog/esim-china) - Travel eSIM data plans for China, activated by QR code, paid in crypto; no account or passport upload.
 
 ## Safety, Health & Emergencies
 
